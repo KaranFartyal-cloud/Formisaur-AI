@@ -4,7 +4,6 @@ import prisma from "@/lib/prisma";
 import { currentUser } from "@clerk/nextjs/server";
 import z from "zod";
 import { revalidatePath } from "next/cache";
-import { InspectionPanel } from "lucide-react";
 
 const openai = new OpenAI({
   apiKey: process.env.GEMINI_API_KEY!,
